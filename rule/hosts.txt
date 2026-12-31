@@ -1,5 +1,5 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - hosts.txt
-# Update time: 2026-12-31 12:43:35
+# Update time: 2027-01-01 03:24:43
 # Expires: 12 hours
 # Total: 8710
 # Repo URL:: https://github.com/hululu1068/AdGuard-Rule
